@@ -1,3 +1,4 @@
+HEAD
 # Text Classification – Sentiment Analysis
 
 This project is a simple **text classification** (sentiment analysis) example using Python and Scikit-learn.
@@ -56,3 +57,6 @@ You should see training output (accuracy and classification report) and a saved 
 - Upgrade to deep learning (LSTM, BERT) for better performance.
 - Add preprocessing (stemming, lemmatization), cross-validation, hyperparameter tuning.
 - Create inference script (load model and predict on new text).
+=======
+# AI-and-Tech-Projects
+>>>>>>> bcf6479f78fcbee4ae56580c605c0e659b820a6f
